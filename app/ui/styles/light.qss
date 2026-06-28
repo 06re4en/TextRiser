@@ -1,0 +1,340 @@
+QMainWindow {
+    background: #f7f8fb;
+    color: #111827;
+}
+
+QWidget {
+    font-size: {{FONT_SIZE_BASE}};
+    color: #111827;
+    background: transparent;
+}
+
+QWidget#AppRoot,
+QWidget#conversationContent,
+QWidget#emptyState {
+    background: #f7f8fb;
+}
+
+QFrame#SidebarWidget {
+    background: #ffffff;
+    border-right: 1px solid #d8dee8;
+}
+
+QPushButton#sidebarButton {
+    background: transparent;
+    border: 0;
+    border-radius: {{RADIUS_16}};
+    padding: 0;
+}
+
+QPushButton#sidebarButton:hover {
+    background: #f1f3f7;
+}
+
+QPushButton#sidebarButton[active="true"] {
+    background: #f1ecff;
+}
+
+QStatusBar {
+    background: #ffffff;
+    color: #667085;
+    border-top: 1px solid #d8dee8;
+    font-size: {{FONT_SIZE_SMALL}};
+}
+
+QMenuBar,
+QMenu {
+    background: #ffffff;
+    color: #111827;
+}
+
+QWidget#PageSurface {
+    background: #f7f8fb;
+}
+
+QLabel#pageTitle,
+QLabel#chatHeaderLabel {
+    color: #111827;
+    font-size: {{FONT_SIZE_TITLE}};
+    font-weight: 650;
+}
+
+QLabel#pageSubtitle,
+QLabel#mutedLabel,
+QLabel#chatStatusLabel {
+    color: #667085;
+    font-size: {{FONT_SIZE_SMALL}};
+}
+
+QFrame#sectionPanel {
+    background: #ffffff;
+    border: 1px solid #d8dee8;
+    border-radius: {{RADIUS_8}};
+}
+
+QGroupBox {
+    background: #ffffff;
+    border: 1px solid #d8dee8;
+    border-radius: {{RADIUS_8}};
+    margin-top: {{SPACE_18}};
+    padding: {{SPACE_16}} {{SPACE_10}} {{SPACE_10}} {{SPACE_10}};
+    color: #111827;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 {{SPACE_6}};
+    color: #667085;
+    background: #ffffff;
+}
+
+QLineEdit,
+QTextEdit,
+QTextBrowser,
+QPlainTextEdit,
+QListWidget,
+QTreeView,
+QTreeWidget,
+QTableWidget,
+QComboBox,
+QSpinBox {
+    background: #f1f3f7;
+    color: #111827;
+    border: 1px solid #d8dee8;
+    border-radius: {{RADIUS_8}};
+    padding: {{SPACE_7}};
+    selection-background-color: {{ACCENT}};
+    selection-color: #ffffff;
+}
+
+QLineEdit:focus,
+QTextEdit:focus,
+QTextBrowser:focus,
+QPlainTextEdit:focus,
+QListWidget:focus,
+QTreeView:focus,
+QTreeWidget:focus,
+QTableWidget:focus,
+QComboBox:focus,
+QSpinBox:focus {
+    border-color: {{ACCENT}};
+}
+
+QComboBox::drop-down {
+    width: 30px;
+    border-left: 1px solid #d8dee8;
+    background: #ffffff;
+    border-top-right-radius: {{RADIUS_8}};
+    border-bottom-right-radius: {{RADIUS_8}};
+}
+
+QComboBox QAbstractItemView {
+    background: #ffffff;
+    color: #111827;
+    border: 1px solid #d8dee8;
+    selection-background-color: #f1ecff;
+    selection-color: #111827;
+    outline: 0;
+}
+
+QPushButton {
+    background: #ffffff;
+    color: #111827;
+    border: 1px solid #d8dee8;
+    border-radius: {{RADIUS_8}};
+    padding: {{SPACE_8}} {{SPACE_12}};
+}
+
+QPushButton:hover {
+    background: #f1f3f7;
+}
+
+QPushButton:pressed {
+    background: #e8ecf3;
+}
+
+QPushButton:disabled {
+    background: #eef1f5;
+    color: #98a2b3;
+    border-color: #d8dee8;
+}
+
+QPushButton#primaryButton,
+QPushButton#chatSendButton {
+    background: {{ACCENT}};
+    border-color: {{ACCENT}};
+    color: #ffffff;
+}
+
+QPushButton#primaryButton:hover,
+QPushButton#chatSendButton:hover {
+    background: {{ACCENT}};
+    border-color: {{ACCENT}};
+}
+
+QPushButton#dangerButton {
+    background: #fff1f3;
+    color: #b42318;
+    border-color: #fecdca;
+}
+
+QPushButton#dangerButton:hover {
+    background: #ffe4e8;
+}
+
+QCheckBox {
+    color: #111827;
+    spacing: {{SPACE_8}};
+}
+
+QSlider::groove:horizontal {
+    height: {{SPACE_5}};
+    background: #d8dee8;
+    border-radius: 2px;
+}
+
+QSlider::handle:horizontal {
+    width: 16px;
+    height: 16px;
+    margin: -6px 0;
+    border-radius: {{RADIUS_8}};
+    background: {{ACCENT}};
+}
+
+QHeaderView::section {
+    background: #ffffff;
+    border: 0;
+    border-bottom: 1px solid #d8dee8;
+    padding: {{SPACE_8}};
+    color: #667085;
+    font-size: {{FONT_SIZE_SMALL}};
+}
+
+QTreeView::item,
+QTreeWidget::item,
+QListWidget::item {
+    min-height: {{ROW_HEIGHT}};
+    border-radius: {{RADIUS_6}};
+}
+
+QTreeView::item:hover,
+QTreeWidget::item:hover,
+QListWidget::item:hover {
+    background: #edf0f6;
+}
+
+QTreeView::item:selected,
+QTreeWidget::item:selected,
+QListWidget::item:selected {
+    background: #f1ecff;
+    color: #111827;
+}
+
+QScrollArea#conversationArea {
+    background: #f7f8fb;
+    border: 0;
+}
+
+QLabel#emptyTitle {
+    color: #111827;
+    font-size: {{FONT_SIZE_TITLE}};
+    font-weight: 650;
+}
+
+QLabel#emptySubtitle {
+    color: #667085;
+    font-size: {{FONT_SIZE_BASE}};
+}
+
+QFrame#assistantBubble {
+    background: #ffffff;
+    border: 1px solid #d8dee8;
+    border-radius: {{RADIUS_8}};
+}
+
+QFrame#userBubble {
+    border-radius: {{RADIUS_18}};
+}
+
+QTextBrowser#bubbleText {
+    color: #111827;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    font-size: {{FONT_SIZE_BASE}};
+}
+
+QFrame#FileAttachment {
+    border: 1px solid #d8dee8;
+    border-radius: {{RADIUS_8}};
+    background-color: #f1f3f7;
+}
+
+QFrame#FileAttachment:hover {
+    background-color: #e8ecf3;
+}
+
+QLabel#FileAttachmentName {
+    color: #111827;
+    font-size: {{FONT_SIZE_SMALL}};
+    background: transparent;
+}
+
+QPushButton#FileExplorerButton {
+    border: 0;
+    border-radius: {{RADIUS_6}};
+    background-color: transparent;
+    padding: 0;
+}
+
+QPushButton#FileExplorerButton:hover {
+    background-color: #d8dee8;
+}
+
+QFrame#chatInputFrame {
+    background: #ffffff;
+    border: 1px solid #d8dee8;
+    border-radius: {{RADIUS_20}};
+}
+
+QLineEdit#chatInput {
+    border: 0;
+    background: transparent;
+    padding: {{SPACE_10}} {{SPACE_12}};
+    font-size: {{FONT_SIZE_BASE}};
+}
+
+QPushButton#chatSendButton {
+    border-radius: {{RADIUS_16}};
+    padding: 0;
+}
+
+QLabel#chatStatusLabel {
+    padding: {{SPACE_6}} {{SPACE_8}};
+    border-radius: {{RADIUS_6}};
+    background: #eef4ff;
+    color: #3538cd;
+}
+
+QLabel#chatStatusLabel[state="warning"] {
+    background: #fff7e6;
+    color: #8a5a00;
+}
+
+QLabel#chatStatusLabel[state="error"] {
+    background: #fff1f3;
+    color: #b42318;
+}
+
+QPlainTextEdit#logViewer {
+    font-family: Consolas, monospace;
+    font-size: {{FONT_SIZE_SMALL}};
+}
+
+QMessageBox,
+QDialog {
+    background: #ffffff;
+    color: #111827;
+}
